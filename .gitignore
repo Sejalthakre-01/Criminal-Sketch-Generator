@@ -1,0 +1,3 @@
+node_modules/
+.venv/
+Image_project/static/generated/
